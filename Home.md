@@ -15,3 +15,4 @@ For each piece of technology, we outline the main design goals and how they fit 
 - [[iOS App|iOSApp]]
 - [[Backend Service|Backend]]
 - [[Web Page|WebPage]]
+- [[Twitter Bot|twitterBot]]
