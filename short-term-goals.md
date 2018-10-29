@@ -1,5 +1,3 @@
-# Short Term Goals
-
 This service contains several components that should rely on each other to provide a more informative solution than each service would individually. Below are the short-term goals of each service.
 
 - **iOS application**
