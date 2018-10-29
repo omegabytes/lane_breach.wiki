@@ -3,7 +3,7 @@ This service contains several components that should rely on each other to provi
 - **iOS application**
     - provide a simple, fast, and intuitive interface for bike lane users to quickly and safely report bike lane blockers.
     - add one or more additional parameters to the report, like vehicle type
-    - Ensure the UI is designed for users who are potentially in motion
+    - Ensure the UI is designed for users who are stopped in a travel lane
         -  large colorful buttons, minimal context-switches, bare-minimum input fields
 - **Twitter bot**
     - add tweets for district-level weekly reports
